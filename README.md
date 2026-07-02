@@ -4,6 +4,17 @@ This repository contains the official inference and report-generation companion 
 
 ---
 
+## Model Access & Download
+
+The model weights are hosted on the Hugging Face Hub:
+* **Hugging Face Model Repository:** [apardesi/gemma-4-e4b-it-fdd-analyst-grpo-gguf](https://huggingface.co/apardesi/gemma-4-e4b-it-fdd-analyst-grpo-gguf)
+
+To run the local inference engines, download the following GGUF assets from the repository:
+* **Base Model GGUF:** `gemma-4-e4b-it-fdd-analyst-grpo-bf16.gguf` (required for text inference)
+* **Vision Projector GGUF:** `gemma-4-e4b-it-fdd-analyst-grpo-bf16-mmproj.gguf` (optional, for multimodal vision support in llama.cpp)
+
+---
+
 ## Features
 
 * **Auto-Chunking:** Extracts pages from a PDF and chunks them into semantic, sentence-preserving passages (defaults to ~300 words).
@@ -102,3 +113,9 @@ The companion script outputs two files in your execution directory:
 * `--no-filter`: Turn off the keywords filter and evaluate every page chunk in the PDF.
 * `--max-words 200`: Adjust target word length per chunk.
 * `--max-items 10`: Cap the maximum number of items to run.
+
+---
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

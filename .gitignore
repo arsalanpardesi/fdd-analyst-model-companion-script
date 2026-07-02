@@ -1,0 +1,39 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments & virtualenvs
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Sensitive files & secrets
+.env
+.env.*
+*token*
+*.pem
+*.key
+*.cert
+
+# Local data & financial inputs/outputs (standard FDD protection)
+*.pdf
+*_report.md
+*_findings.jsonl
+test-outputs/
+reports/
+data/
+
+# IDE / System files
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
