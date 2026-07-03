@@ -8,6 +8,7 @@ This repository contains the official inference and report-generation companion 
 
 The model weights are hosted on the Hugging Face Hub:
 * **Hugging Face Model Repository:** [apardesi/gemma-4-e4b-it-fdd-analyst-grpo-gguf](https://huggingface.co/apardesi/gemma-4-e4b-it-fdd-analyst-grpo-gguf)
+* **Hugging Face Model PyTorch Adapter Repository:** [apardesi/gemma-4-e4b-it-fdd-analyst-grpo](https://huggingface.co/apardesi/gemma-4-e4b-it-fdd-analyst-grpo)
 
 To run the local inference engines, download the following GGUF assets from the repository:
 * **Base Model GGUF:** `gemma-4-e4b-it-fdd-analyst-grpo-bf16.gguf` (required for text inference)
